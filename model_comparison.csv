@@ -1,0 +1,4 @@
+,ROC-AUC,ROC-AUC std,PR-AUC,Brier
+Logistic Regression,0.741,0.104,0.602,0.164
+Random Forest,0.649,0.124,0.515,0.183
+Gradient Boosting,0.609,0.098,0.429,0.21
